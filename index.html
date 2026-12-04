@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor Fatima | Electrical Engineering Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef3f6;
+    --ink: #1b2a41;
+    --muted: #51627a;
+    --line: #c5d3de;
+    --accent: #1f6f8b;
+    --mark: #f2c14e;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image: radial-gradient(circle, var(--line) 2px, transparent 2px);
+    background-size: 24px 24px;
+  }
+  h1, h2, h3, nav a {
+    font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 5;
+    background: var(--ink);
+    display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem;
+    justify-content: center; padding: 0.75rem 1rem;
+  }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+  nav a:hover { color: var(--mark); }
+
+  header {
+    max-width: 920px; margin: 0 auto;
+    padding: 5rem 1.25rem 3rem;
+  }
+  header h1 {
+    font-size: clamp(2.8rem, 9vw, 5.5rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+  header p.role {
+    margin-top: 1.25rem;
+    font-size: 1.25rem;
+    max-width: 34rem;
+  }
+  header p.role span {
+    background: linear-gradient(transparent 60%, var(--mark) 60%);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .hero-intro { margin-top: 1.5rem; max-width: 38rem; color: var(--muted); }
+
+  main { max-width: 920px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+  section {
+    background: var(--card);
+    border: 2px solid var(--ink);
+    padding: 1.75rem 1.5rem;
+    margin-top: 2rem;
+  }
+  section h2 { font-size: 1.7rem; margin-bottom: 1rem; letter-spacing: -0.01em; }
+  section h3 { font-size: 1.1rem; margin-top: 1rem; }
+  p + p { margin-top: 0.75rem; }
+  .meta { color: var(--muted); font-size: 0.95rem; }
+
+  ul.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  ul.tags li {
+    border: 1.5px solid var(--accent); color: var(--accent);
+    padding: 0.15rem 0.75rem; font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 0.95rem; background: #f4fafc;
+  }
+  ul.list { padding-left: 1.2rem; }
+  ul.list li { margin-top: 0.4rem; }
+
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 0.5rem; }
+  .project { border-left: 5px solid var(--accent); padding: 0.25rem 0 0.25rem 1rem; }
+  .project h3 { margin-top: 0; }
+
+  footer { text-align: center; padding: 2rem 1rem 3rem; color: var(--muted); font-size: 0.95rem; }
+
+  @media (max-width: 480px) {
+    header { padding-top: 3rem; }
+    section { padding: 1.25rem 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#workshops">Workshops</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Noor Fatima</h1>
+  <p class="role"><span>Electrical Engineering student at the Institute of Space Technology</span></p>
+  <p class="hero-intro">I’m a first-year engineer who likes understanding how things work, from circuits and physics labs to the code behind a web page.</p>
+</header>
+
+<main>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>Hi, I’m Noor. I’m a freshman in the B.S. Electrical Engineering program at the Institute of Space Technology (IST), Islamabad. This website is my first portfolio, built with plain HTML and CSS for my Applications of ICT course.</p>
+    <p>I want to expand my knowledge in electrical engineering while contributing to meaningful projects.</p>
+  </section>
+
+  <section id="education">
+    <h2>Educational background</h2>
+    <h3>B.S. Electrical Engineering, Institute of Space Technology</h3>
+    <p class="meta">2026 – present · Currently in first semester</p>
+    <p>Courses this semester: Applications of ICT (with lab), Applied Physics (with lab), Calculus, Engineering Drawing &amp; Graphics, Thermodynamics, English Communication Skills, Occupational Health &amp; Safety.</p>
+    <h3>FSc Pre-Engineering, Punjab Group of Colleges</h3>
+    <p class="meta">2024 – 2026</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and interests</h2>
+    <h3>Technical skills</h3>
+    <ul class="tags">
+      <li>HTML and CSS</li>
+      <li>Calculus, algebra, circuits, physics</li>
+      <li>Git &amp; GitHub</li>
+      <li>MS Office applications</li>
+      <li>Number systems</li>
+      <li>Project building (LFR, RC planes, UAVs)</li>
+      <li>Project tracking</li>
+    </ul>
+    <h3>Interests</h3>
+    <ul class="tags">
+      <li>Academia</li>
+      <li>Robotics</li>
+      <li>Renewable energy and power systems</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects and achievements</h2>
+    <div class="grid">
+      <div class="project">
+        <h3>HTML &amp; CSS forms and profile page</h3>
+        <p>Built a styled form and a personal profile page in an ICT lab, using advanced HTML tags and CSS rules.</p>
+      </div>
+      <div class="project">
+        <h3>RC plane design and testing</h3>
+        <p>Designed and tested an RC plane, focusing on aerodynamics and control systems.</p>
+      </div>
+      <div class="project">
+        <h3>Pendulum measurement lab</h3>
+        <p>Practised careful measurement and uncertainty using a PASCO Capstone pendulum setup.</p>
+      </div>
+      <div class="project">
+        <h3>Computer lab maintenance plan</h3>
+        <p>Group project (in progress): a one-month maintenance schedule for a 50-computer lab, managed as tasks in ClickUp.</p>
+      </div>
+      <div class="project">
+        <h3>This portfolio</h3>
+        <p>Designed with HTML and CSS and hosted for free on GitHub Pages.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshops">
+    <h2>Workshops attended</h2>
+    <ul class="list">
+      <li>Line-following robot workshop, conducted by IRS, October 2026</li>
+      <li>UAV design workshop, conducted by Aero Hercules, November 2026</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:noorifatima785@gmail.com">noorifatima785@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/noortech52">github.com/noortech52</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/noor-fatima-a32368385/">linkedin.com/in/noor-fatima-a32368385</a></p>
+  </section>
+
+</main>
+
+<footer>© 2026 Noor Fatima · Institute of Space Technology</footer>
+
+</body>
+</html>
